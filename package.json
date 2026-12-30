@@ -1,0 +1,32 @@
+{
+  "name": "wayyoudream-ai",
+  "private": true,
+  "version": "0.1.0",
+  "description": "WayYouDream AI — Intelligent global travel planning SaaS",
+  "type": "module",
+  "workspaces": [
+    "shared",
+    "server",
+    "client"
+  ],
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  },
+  "scripts": {
+    "dev": "npm run build:shared && concurrently -n server,client -c green,cyan \"npm run dev -w server\" \"npm run dev -w client\"",
+    "dev:server": "npm run build:shared && npm run dev -w server",
+    "dev:client": "npm run build:shared && npm run dev -w client",
+    "build:shared": "npm run build -w shared",
+    "build:server": "npm run build -w server",
+    "build:client": "npm run build -w client",
+    "build": "npm run build:shared && npm run build:server && npm run build:client",
+    "typecheck": "npm run build:shared && npm run typecheck -w shared && npm run typecheck -w server && npm run typecheck -w client",
+    "test": "npm run build:shared && npm run test -w server",
+    "clean": "node -e \"const fs=require('fs');['shared/dist','server/dist','client/dist'].forEach(p=>fs.rmSync(p,{recursive:true,force:true}));\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "typescript": "^5.7.3"
+  }
+}

@@ -1,0 +1,9 @@
+export { HeroSection } from './HeroSection';
+export { DestinationsSection } from './DestinationsSection';
+export { HowItWorksSection } from './HowItWorksSection';
+export { FeaturesSection } from './FeaturesSection';
+export { WhyChooseSection } from './WhyChooseSection';
+export { SampleItinerariesSection } from './SampleItinerariesSection';
+export { TestimonialsSection } from './TestimonialsSection';
+export { FaqSection } from './FaqSection';
+export { FinalCtaSection } from './FinalCtaSection';
