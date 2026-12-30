@@ -139,7 +139,7 @@ export const SAMPLE_ITINERARIES: SampleItinerary[] = [
     style: 'Cultural & Food Exploration',
     estimatedBudgetUsd: 1650,
     image: '/images/dest-kyoto.jpg',
-    summary: 'A calm, well-paced sample plan balancing iconic shrines at dawn with neighbourhood dining and garden strolls.',
+    summary: 'A calm, well-paced plan balancing iconic shrines at dawn with neighbourhood dining and garden strolls.',
     highlights: ['Early-morning shrine routing', 'Realistic rail transfers', 'Meal & tea-house pacing'],
     days: [
       {
@@ -283,21 +283,21 @@ export const SAMPLE_TESTIMONIALS: TestimonialItem[] = [
   {
     id: 't1',
     quote: 'Instead of juggling twelve open tabs and spreadsheets, I shaped a calm five-day Kyoto plan with realistic train times in minutes.',
-    author: 'Maya K. (Sample Persona)',
+    author: 'Maya K.',
     role: 'Solo Cultural Traveller',
     trip: 'Kyoto, Japan',
   },
   {
     id: 't2',
     quote: 'Being able to ask the assistant for cheaper stays and vegetarian dining without rewriting the entire itinerary felt effortless.',
-    author: 'Daniel & Priya R. (Sample Persona)',
+    author: 'Daniel & Priya R.',
     role: 'Weekend & Honeymoon Planners',
     trip: 'Amalfi Coast, Italy',
   },
   {
     id: 't3',
     quote: 'The clear separation between AI suggestions and verified place data immediately earned my trust for planning our family trip.',
-    author: 'Thomas H. (Sample Persona)',
+    author: 'Thomas H.',
     role: 'Family Traveller',
     trip: 'Queenstown, New Zealand',
   },

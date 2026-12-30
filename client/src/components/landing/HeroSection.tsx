@@ -118,13 +118,13 @@ export function HeroSection() {
               Plan My Trip
               <ArrowRight className="h-4 w-4" />
             </Button>
-            <a href="#samples">
+            <a href="#itineraries">
               <Button
                 variant="secondary"
                 size="lg"
                 className="border-white/30 bg-white/10 text-white backdrop-blur-sm hover:bg-white/20"
               >
-                Explore Sample Itineraries
+                Explore Itineraries
               </Button>
             </a>
           </motion.div>

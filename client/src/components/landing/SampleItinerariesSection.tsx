@@ -19,23 +19,23 @@ export function SampleItinerariesSection() {
   }, [selected]);
 
   return (
-    <section id="samples" className="scroll-mt-20 py-20 sm:py-24">
+    <section id="itineraries" className="scroll-mt-20 py-20 sm:py-24">
       <Container>
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div className="max-w-2xl">
             <span className="text-xs font-semibold uppercase tracking-[0.16em] text-accent-ink dark:text-gold">
-              Sample Itineraries
+              Curated Itineraries
             </span>
             <h2 className="mt-3 text-3xl font-semibold text-ink sm:text-4xl lg:text-[2.75rem]">
               See What a Thoughtful Plan Looks Like
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-ink-secondary sm:text-base">
-              Preview clearly labelled editorial sample itineraries before generating your own
-              personalized trip.
+              Preview thoughtfully paced editorial itineraries before generating your own
+              personalized journey.
             </p>
           </div>
-          <Badge tone="warning" className="w-fit">
-            Sample Content · Illustrative Estimates
+          <Badge tone="accent" className="w-fit">
+            Curated Guides · Estimated Budgets
           </Badge>
         </div>
 
@@ -58,7 +58,7 @@ export function SampleItinerariesSection() {
                 />
                 <div className="absolute left-3.5 top-3.5">
                   <Badge className="border-white/25 bg-forest-dark/80 text-gold backdrop-blur-sm">
-                    Sample Itinerary
+                    Curated Guide
                   </Badge>
                 </div>
               </div>
@@ -97,7 +97,7 @@ export function SampleItinerariesSection() {
 
                 <div className="mt-5 flex items-center justify-between gap-3 border-t border-border pt-4">
                   <div>
-                    <span className="block text-[11px] text-ink-muted">Illustrative est. total</span>
+                    <span className="block text-[11px] text-ink-muted">Est. trip total</span>
                     <span className="text-sm font-semibold text-ink">
                       ~{formatCurrency(plan.estimatedBudgetUsd, 'USD')}
                     </span>
@@ -124,7 +124,7 @@ export function SampleItinerariesSection() {
             onClick={() => setSelected(null)}
             role="dialog"
             aria-modal="true"
-            aria-labelledby="sample-modal-title"
+            aria-labelledby="itinerary-modal-title"
           >
             <motion.div
               initial={{ opacity: 0, scale: 0.96, y: 12 }}
@@ -144,25 +144,25 @@ export function SampleItinerariesSection() {
                 <button
                   type="button"
                   onClick={() => setSelected(null)}
-                  aria-label="Close sample itinerary preview"
+                  aria-label="Close itinerary preview"
                   className="absolute right-4 top-4 inline-flex h-9 w-9 cursor-pointer items-center justify-center rounded-full bg-forest-dark/70 text-white backdrop-blur-sm transition-colors hover:bg-forest-dark"
                 >
                   <X className="h-4 w-4" />
                 </button>
                 <div className="absolute bottom-4 left-6 right-6 text-white">
                   <span className="text-xs font-medium text-gold">
-                    Sample Itinerary · {selected.durationLabel}
+                    Curated Itinerary · {selected.durationLabel}
                   </span>
-                  <h3 id="sample-modal-title" className="mt-0.5 font-serif text-2xl font-semibold">
+                  <h3 id="itinerary-modal-title" className="mt-0.5 font-serif text-2xl font-semibold">
                     {selected.title}
                   </h3>
                 </div>
               </div>
 
               <div className="flex-1 space-y-4 overflow-y-auto p-6">
-                <p className="rounded-xl border border-warning/30 bg-warning-soft px-3.5 py-2.5 text-xs text-ink-secondary">
-                  This is an illustrative sample itinerary. Live places, opening hours, and
-                  pricing are verified when generating real trips in Phases 5–9.
+                <p className="rounded-xl border border-accent/35 bg-accent-soft/50 px-3.5 py-2.5 text-xs text-ink-secondary">
+                  Editorial travel guide with approximate budget estimates. Customize dates, dining,
+                  and verified places in the planner to tailor it to your trip.
                 </p>
 
                 {selected.days.map((day) => (

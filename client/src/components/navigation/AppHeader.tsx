@@ -17,7 +17,7 @@ import { cn } from '@/utils/cn';
 const NAV_LINKS = [
   { label: 'Destinations', href: '/#destinations' },
   { label: 'How It Works', href: '/#how-it-works' },
-  { label: 'Sample Trips', href: '/#samples' },
+  { label: 'Itineraries', href: '/#itineraries' },
   { label: 'FAQ', href: '/#faq' },
 ];
 

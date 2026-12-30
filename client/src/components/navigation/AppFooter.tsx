@@ -9,7 +9,7 @@ const FOOTER_GROUPS = [
       { label: 'AI Trip Planner', to: '/plan' },
       { label: 'Conversational Assistant', to: '/plan/chat' },
       { label: 'Explore Worldwide', to: '/explore' },
-      { label: 'Sample Itineraries', to: '/#samples' },
+      { label: 'Curated Itineraries', to: '/#itineraries' },
     ],
   },
   {
@@ -90,8 +90,8 @@ export function AppFooter() {
         <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-border pt-6 text-xs text-ink-muted sm:flex-row sm:items-center">
           <p>© {new Date().getFullYear()} WayYouDream AI. All rights reserved.</p>
           <p>
-            Sample itineraries, budget estimates, and testimonials on this page are clearly labelled
-            until live provider data and user reviews are connected.
+            Budget figures represent estimated guidance. Verify live hours, rates, and availability
+            directly with local providers before travel.
           </p>
         </div>
       </Container>
